@@ -9,10 +9,10 @@ pipeline {
     stages {
 
         stage('Checkout') {
-            steps {
-                git 'https://github.com/manaspratap1/TopBrainsAssessment1.git'
-            }
-        }
+    steps {
+        git branch: 'main', url: 'https://github.com/manaspratap1/TopBrainsAssessment1.git'
+    }
+}
 
         stage('Build') {
             steps {
