@@ -12,7 +12,7 @@ public class MainApp {
         BankService service = new BankService();
 
         try {
-            service.withdraw(account, 60000);   // Change value to test different exceptions
+            service.withdraw(account, 65000);   // Change value to test different exceptions
         }
         catch (InvalidAmountException |
                ExceedsLimitException |
